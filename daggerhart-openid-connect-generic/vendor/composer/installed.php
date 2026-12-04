@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'daggerhart/openid-connect-generic',
-        'pretty_version' => '3.11.6',
-        'version' => '3.11.6.0',
-        'reference' => '77ce8b4a306fe6606021dd12ea58d1a4c13515f5',
+        'pretty_version' => '3.11.7',
+        'version' => '3.11.7.0',
+        'reference' => 'c017aaff6bd83be56f81130858e47e5a0e5425f2',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'daggerhart/openid-connect-generic' => array(
-            'pretty_version' => '3.11.6',
-            'version' => '3.11.6.0',
-            'reference' => '77ce8b4a306fe6606021dd12ea58d1a4c13515f5',
+            'pretty_version' => '3.11.7',
+            'version' => '3.11.7.0',
+            'reference' => 'c017aaff6bd83be56f81130858e47e5a0e5425f2',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
