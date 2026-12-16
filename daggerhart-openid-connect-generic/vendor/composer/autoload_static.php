@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit2aa6dd61a059ca6ebdffe79ff8131c9e
+class ComposerStaticInitbb41ae567275150644796d719971c911
 {
     public static $prefixLengthsPsr4 = array (
         'F' =>
@@ -35,6 +35,7 @@ class ComposerStaticInit2aa6dd61a059ca6ebdffe79ff8131c9e
         'Composer\\Installers\\AnnotateCmsInstaller' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/AnnotateCmsInstaller.php',
         'Composer\\Installers\\AsgardInstaller' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/AsgardInstaller.php',
         'Composer\\Installers\\AttogramInstaller' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/AttogramInstaller.php',
+        'Composer\\Installers\\BackdropInstaller' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/BackdropInstaller.php',
         'Composer\\Installers\\BaseInstaller' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/BaseInstaller.php',
         'Composer\\Installers\\BitrixInstaller' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/BitrixInstaller.php',
         'Composer\\Installers\\BonefishInstaller' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/BonefishInstaller.php',
@@ -105,8 +106,6 @@ class ComposerStaticInit2aa6dd61a059ca6ebdffe79ff8131c9e
         'Composer\\Installers\\PxcmsInstaller' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/PxcmsInstaller.php',
         'Composer\\Installers\\RadPHPInstaller' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/RadPHPInstaller.php',
         'Composer\\Installers\\ReIndexInstaller' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/ReIndexInstaller.php',
-        'Composer\\Installers\\Redaxo5Installer' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/Redaxo5Installer.php',
-        'Composer\\Installers\\RedaxoInstaller' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/RedaxoInstaller.php',
         'Composer\\Installers\\RoundcubeInstaller' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/RoundcubeInstaller.php',
         'Composer\\Installers\\SMFInstaller' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/SMFInstaller.php',
         'Composer\\Installers\\ShopwareInstaller' => __DIR__ . '/..' . '/composer/installers/src/Composer/Installers/ShopwareInstaller.php',
@@ -150,9 +149,9 @@ class ComposerStaticInit2aa6dd61a059ca6ebdffe79ff8131c9e
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit2aa6dd61a059ca6ebdffe79ff8131c9e::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit2aa6dd61a059ca6ebdffe79ff8131c9e::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit2aa6dd61a059ca6ebdffe79ff8131c9e::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitbb41ae567275150644796d719971c911::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitbb41ae567275150644796d719971c911::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitbb41ae567275150644796d719971c911::$classMap;
 
         }, null, ClassLoader::class);
     }

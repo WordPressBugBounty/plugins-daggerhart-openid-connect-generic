@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'daggerhart/openid-connect-generic',
-        'pretty_version' => '3.11.7',
-        'version' => '3.11.7.0',
-        'reference' => 'c017aaff6bd83be56f81130858e47e5a0e5425f2',
+        'pretty_version' => '3.12.0',
+        'version' => '3.12.0.0',
+        'reference' => '4d64385e745f01850d313f08dc3866cc3d9fb22d',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,18 +11,18 @@
     ),
     'versions' => array(
         'composer/installers' => array(
-            'pretty_version' => 'v2.3.0',
-            'version' => '2.3.0.0',
-            'reference' => '12fb2dfe5e16183de69e784a7b84046c43d97e8e',
+            'pretty_version' => 'v2.4.0',
+            'version' => '2.4.0.0',
+            'reference' => 'd4ed731e9e1a7c13de31273d536a718f3dffcb16',
             'type' => 'composer-plugin',
             'install_path' => __DIR__ . '/./installers',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
         'daggerhart/openid-connect-generic' => array(
-            'pretty_version' => '3.11.7',
-            'version' => '3.11.7.0',
-            'reference' => 'c017aaff6bd83be56f81130858e47e5a0e5425f2',
+            'pretty_version' => '3.12.0',
+            'version' => '3.12.0.0',
+            'reference' => '4d64385e745f01850d313f08dc3866cc3d9fb22d',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
